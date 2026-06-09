@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://whois-lookup.pages.dev/sitemap.xml
